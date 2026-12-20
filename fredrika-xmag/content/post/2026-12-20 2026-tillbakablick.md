@@ -1,0 +1,111 @@
+---
+title: "Fredrika 2026: fem historiker, en stjärna och en bok på 400 sidor"
+url: "/2026-tillbakablick/"
+date: "2026-12-20"
+images: ["/img/2026-12-julfest-kaj-talar.jpg"]
+author: ['Kaj']
+# Olistat tills vidare; återställ vid publicering:
+# categories: ['Tillbakablick']
+# tags: ['översikt', 'historia', 'sls', 'svenska kulturfonden', 'projekt fredrika']
+toc: false
+draft: false
+_build:
+  list: false
+  publishResources: true
+  render: true
+---
+<p><small>Kaj Arnö talar på Fredrikas julfest på Mamma Rosa i Helsingfors den 15 december 2026. På borden ligger Volym I. Foto: [fotograf].</small></p>
+
+Projekt Fredrika firade jul på Mamma Rosa i Helsingfors den 15 december 2026, ett år och en vecka efter förra julfesten på samma ställe. I sitt tal såg Kaj Arnö tillbaka på året som gått och framåt mot 2027. Talet finns som film på YouTube, textat på svenska: [Det svenska Finland på öppen data](https://youtu.be/4vc8RLHO6Qk).
+
+Det här inlägget handlar om 2026. [Planerna för 2027](/2027-planer/) och [frågan om hur orden svensk och finne borde beskrivas på Wikipedia](/svensk-och-finne/) har egna inlägg.
+
+## Fem historiker
+
+Det viktigaste i år är att vi fick börja arbeta med riktiga historiker: Samuel Brander, Valter Finnäs, Ida Karlgren, Johan Pekanmäki och Pavel Petrov. Kontakten föddes på Svenska litteratursällskapets 140-årsjubileum den 5 februari 2025. Där lärde vi känna Henrika Tandefelt, som introducerade oss för Historicus, ämnesföreningen för de svenska historiestuderandena vid Helsingfors universitet.
+
+![Samuel, Valter, Ida, Johan och Pavel](/img/2026-12-julfest-historiker.jpg)
+<p><small>Fem historiker: Samuel Brander, Valter Finnäs, Ida Karlgren, Johan Pekanmäki och Pavel Petrov.</small></p>
+
+Historikerna har lärt oss begreppshistoria och historiografi: hur orden svekoman och fennoman har använts, och vad svensk, finne, finlandssvensk, finländare och till och med Finland syftar på. Bland de ämnen de har skrivit om på Wikipedia finns:
+
+![Fennoman och svekoman](/img/2026-12-julfest-fennoman-svekoman.jpg)
+<p><small>Fennoman och svekoman: J. V. Snellman (B. Reinhold Nylander 1849) och A. O. Freudenthal (Daniel Nyblin 1877).</small></p>
+
+- Ida Karlgren: [finska språkstriden](https://sv.wikipedia.org/wiki/Finska_språkstriden) och [Ungfinska partiet](https://sv.wikipedia.org/wiki/Ungfinska_partiet)
+- Samuel Brander: [finländare](https://sv.wikipedia.org/wiki/Finländare), [Vårt land](https://sv.wikipedia.org/wiki/Vårt_land) och [Simeon Levis resa till Finland](https://sv.wikipedia.org/wiki/Simeon_Levis_resa_till_Finland)
+- Valter Finnäs: [bygdesvenskhet](https://sv.wikipedia.org/wiki/Bygdesvenskhet), [kultursvenskhet](https://sv.wikipedia.org/wiki/Kultursvenskhet), [fennofili](https://sv.wikipedia.org/wiki/Fennofili) och [fennomani](https://sv.wikipedia.org/wiki/Fennomani)
+- Johan Pekanmäki: [svekomani](https://sv.wikipedia.org/wiki/Svekomani), [äktfinskhet](https://sv.wikipedia.org/wiki/Äktfinskhet), [förvaltningsspråk i Finland](https://sv.wikipedia.org/wiki/Förvaltningsspråk_i_Finland), [östsvenskhet](https://sv.wikipedia.org/wiki/Östsvenskhet) och [förtrycksperioderna](https://sv.wikipedia.org/wiki/Förtrycksperioderna_i_Finland)
+- Pavel Petrov: [Finlands namn](https://sv.wikipedia.org/wiki/Finlands_namn), [försvenskning](https://sv.wikipedia.org/wiki/Försvenskning), [hattarnas ryska krig](https://sv.wikipedia.org/wiki/Hattarnas_ryska_krig), [åboromantiken](https://sv.wikipedia.org/wiki/Åboromantiken), [Gamla Finland](https://sv.wikipedia.org/wiki/Gamla_Finland), [Viborg](https://sv.wikipedia.org/wiki/Viborg,_Ryssland), [viborgsromantiken](https://sv.wikipedia.org/wiki/Viborgsromantiken) och [Finlands historiska landskap](https://sv.wikipedia.org/wiki/Historiska_landskap_i_Finland)
+
+## Den första utmärkta artikeln
+
+Pavel Petrovs artikel [Finlands namn](https://sv.wikipedia.org/wiki/Finlands_namn) är den första artikeln i Fredrikas regi som har blivit utmärkt artikel på svenska Wikipedia. Det syns som en stjärna i marginalen. Pavel har skrivit om ämnet inte bara på svenska utan också på finska, engelska och ryska.
+
+![Finlands namn, utmärkt artikel](/img/2026-12-julfest-finlands-namn.jpg)
+<p><small>Finlands namn, den första utmärkta artikeln i Fredrikas regi. Bilden: Generalkarta öfver Storfurstendömet Finland, 1863.</small></p>
+
+## 1,5 miljoner tecken
+
+Sedan den 1 april 2026 har Fredrika skrivit omkring 1,5 miljoner tecken ny text på Wikipedia. Det har gått för att vi blev bättre på att använda AI som hjälpmedel: för att jämföra artiklar mellan olika språk och med källorna, och för att se vad som saknas. AI hjälper oss som människor och wikipedianer, oavsett om vi är ingenjörer eller historiker.
+
+![Omkring 1,5 MB ny text](/img/2026-12-julfest-1-5-mb.jpg)
+<p><small>Omkring 1,5 miljoner tecken ny text. Bilden: R. W. Ekman, Kejsar Alexander II öppnar lantdagen 1863, via Wikimedia Commons.</small></p>
+
+## Volym I
+
+Boken *Det svenska Finland på öppen data, Volym I* har 64 artiklar på 400 sidor. Den bygger på svenska Wikipedia och Wikimedia Commons. Den text som historikerna, Robert Silén och Kaj Arnö har skrivit står i svart, resten i mörkgrått. Vår andel är 72 procent. Boken finns i 140 exemplar och är daterad 2027.
+
+![Volym I: 400 sidor, 64 artiklar](/img/2026-12-julfest-volym-i.jpg)
+<p><small>Det svenska Finland på öppen data, Volym I: 400 sidor och 64 artiklar.</small></p>
+
+Boken var inte utlovad i något av projekten. Den kom som en naturlig frukt av arbetet med Svenska litteratursällskapet och Kulturfonden.
+
+![Frukten: Volym I](/img/2026-12-julfest-frukten.jpg)
+<p><small>Frukten: Volym I. Bilden: Helene Schjerfbeck, De röda äpplena, 1915, Nationalgalleriet, via Wikimedia Commons.</small></p>
+
+## En artikel i Militärhistorisk tidskrift
+
+Vi skrev också artikeln »Finlands militära arv – och ansvaret för hur det beskrivs på Wikipedia» för Militärhistorisk tidskrift, som Försvarshögskolan och Kungliga krigsvetenskapsakademien ger ut i Sverige. Vår rådgivare Patrik Lindfors förmedlade kontakten till professor Nils-Erik Villstrand i Åbo, som sitter i redaktionsrådet, och han i sin tur till huvudredaktören Thomas Roth.
+
+Artikeln bygger på vårt arbete med Biografiskt lexikon för Finland (BLF). Av de 1 638 personerna i BLF hade 110 militär som huvudsysselsättning, och ytterligare 361 hade en tydlig militär koppling. En stor del av den elit som har ansetts värd en BLF-artikel har alltså gjort värnplikt och deltagit i Finlands krig. Det vet man inte alltid i Sverige, och svenska Wikipedia är ett bra sätt att föra Finlands dyrköpta historiska lärdomar vidare dit.
+
+![Militärhistorisk tidskrift](/img/2026-12-julfest-mht.jpg)
+<p><small>Militärhistorisk tidskrift, utgiven av Försvarshögskolan och Kungliga krigsvetenskapsakademien.</small></p>
+
+## Rapporten Det svenska Finland på Wikipedia 2026
+
+Rapporten *Det svenska Finland på Wikipedia 2026* är en utvidgad uppdatering av rapporten från 2020. Den växte från 24 till 67 sidor och omfattar 33 242 artiklar. Den visar vad andra och vad Fredrika har åstadkommit, och den är vår slutrapport till Svenska kulturfonden för 2026. Tre resultat:
+
+![Rapporten 2026: 67 sidor](/img/2026-12-julfest-rapporten.jpg)
+<p><small>Det svenska Finland på Wikipedia 2026: 67 sidor om 33 242 artiklar.</small></p>
+
+- **Under 50 procent** av visningarna på svenska Wikipedia kommer i dag från människor.
+- **Minus 3 procent:** så mycket har de mänskliga läsarna av artiklarna om det svenska Finland minskat sedan 2020. För hela svenska Wikipedia är minskningen 43 procent.
+- **2 av 14:** så många språkmodeller tänkte på att en svensk författare kan vara från Finland, när de fick frågan vilka de största svenska författarna är.
+
+Det sista resultatet är allt annat än en god nyhet: det svenska Finland är osynligt när frågan inte uttryckligen nämner det. Om det handlar inlägget [Svensk och finne på Wikipedia](/svensk-och-finne/). Rapporten finns här: [länk till rapporten].
+
+![Under 50 procent](/img/2026-12-julfest-under-50.jpg)
+<p><small>Under 50 procent av visningarna på svenska Wikipedia kommer i dag från människor.</small></p>
+
+![Minus 3 procent](/img/2026-12-julfest-minus-3.jpg)
+<p><small>Minus 3 procent för våra artiklar, minus 43 procent för hela svenska Wikipedia.</small></p>
+
+![2 av 14](/img/2026-12-julfest-2-av-14-runeberg-topelius.jpg)
+<p><small>2 av 14 språkmodeller tänkte på en finlandssvensk författare. Bilden: Johan Ludvig Runeberg och Zacharias Topelius, SLS, via Wikimedia Commons.</small></p>
+
+## Med Svenska litteratursällskapet
+
+För Svenska litteratursällskapet i Finland (SLS) gjorde vi i år, liksom 2025, fyra arbetspaket: två om BLF och två om det svenska Finland på öppen data i allmänhet. Tidigare år kunde vi mest lägga in källhänvisningar till BLF i artiklarna om de 1 638 personerna. I år har vi kunnat föra in mycket text, och inte bara på svenska.
+
+Vi har inte heller nöjt oss med personartiklarna, utan förbättrat också det vi kallar sekundära artiklar. När BLF berättar om Svinhufvud uppdaterar vi alltså inte bara artikeln om honom, utan också artikeln om Kagalen, motståndet mot förryskningen. Uppslagsverket Finland har vi använt på samma sätt.
+
+![Svinhufvud och Kagalen](/img/2026-12-julfest-kagalen.jpg)
+<p><small>Från Svinhufvud till Kagalen. Bilden: Kagalens medlemmar på Träskända gård i Esbo den 10 april 1903, CC BY-SA 3.0.</small></p>
+
+Det nya 2026 var att SLS inte längre utgår bara från sina egna källor. Där vi hittade luckor i beskrivningen av det svenska Finland som SLS-källorna inte räcker till, har vi kunnat fylla dem med andra källor.
+
+## Tack
+
+Tack till Svenska litteratursällskapet i Finland, Svenska kulturfonden och Föreningen Bokkultur, som har gjort året och boken möjliga. Och tack till alla som kom på julfesten och fyllde i våra frågelappar.
