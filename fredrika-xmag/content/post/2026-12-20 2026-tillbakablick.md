@@ -14,11 +14,11 @@ _build:
   publishResources: true
   render: true
 ---
-<p><small>Kaj Arnö talar på Fredrikas julfest på Mamma Rosa i Helsingfors den 15 december 2026. På borden ligger Volym I. Foto: [fotograf].</small></p>
+<p><small>Kaj Arnö talar på Fredrikas julfest på Mamma Rosa i Helsingfors den 15 december 2026. På borden ligger Volym I. Foto: Robert Silén.</small></p>
 
 Projekt Fredrika firade jul på Mamma Rosa i Helsingfors den 15 december 2026, ett år och en vecka efter förra julfesten på samma ställe. I sitt tal såg Kaj Arnö tillbaka på året som gått och framåt mot 2027. Talet finns som film på YouTube, textat på svenska: [Det svenska Finland på öppen data](https://youtu.be/4vc8RLHO6Qk).
 
-Det här inlägget handlar om 2026. [Planerna för 2027](/2027-planer/) och [frågan om hur orden svensk och finne borde beskrivas på Wikipedia](/svensk-och-finne/) har egna inlägg.
+Det här inlägget handlar om 2026. [Planerna för 2027](/2027-planer/) har ett eget inlägg.
 
 ## Fem historiker
 
@@ -37,6 +37,8 @@ Historikerna har lärt oss begreppshistoria och historiografi: hur orden svekoma
 - Valter Finnäs: [bygdesvenskhet](https://sv.wikipedia.org/wiki/Bygdesvenskhet), [kultursvenskhet](https://sv.wikipedia.org/wiki/Kultursvenskhet), [fennofili](https://sv.wikipedia.org/wiki/Fennofili) och [fennomani](https://sv.wikipedia.org/wiki/Fennomani)
 - Johan Pekanmäki: [svekomani](https://sv.wikipedia.org/wiki/Svekomani), [äktfinskhet](https://sv.wikipedia.org/wiki/Äktfinskhet), [förvaltningsspråk i Finland](https://sv.wikipedia.org/wiki/Förvaltningsspråk_i_Finland), [östsvenskhet](https://sv.wikipedia.org/wiki/Östsvenskhet) och [förtrycksperioderna](https://sv.wikipedia.org/wiki/Förtrycksperioderna_i_Finland)
 - Pavel Petrov: [Finlands namn](https://sv.wikipedia.org/wiki/Finlands_namn), [försvenskning](https://sv.wikipedia.org/wiki/Försvenskning), [hattarnas ryska krig](https://sv.wikipedia.org/wiki/Hattarnas_ryska_krig), [åboromantiken](https://sv.wikipedia.org/wiki/Åboromantiken), [Gamla Finland](https://sv.wikipedia.org/wiki/Gamla_Finland), [Viborg](https://sv.wikipedia.org/wiki/Viborg,_Ryssland), [viborgsromantiken](https://sv.wikipedia.org/wiki/Viborgsromantiken) och [Finlands historiska landskap](https://sv.wikipedia.org/wiki/Historiska_landskap_i_Finland)
+
+Vid sidan av historikerna har Robert Silén skrivit bland annat om [senaten för Finland](https://sv.wikipedia.org/wiki/Senaten_för_Finland), [storfurstendömet Finland](https://sv.wikipedia.org/wiki/Storfurstendömet_Finland), [lantdagen 1863](https://sv.wikipedia.org/wiki/Lantdagen_1863), [mordet på Nikolaj Bobrikov](https://sv.wikipedia.org/wiki/Mordet_på_Nikolaj_Bobrikov), [Finlands ekonomi](https://sv.wikipedia.org/wiki/Finlands_ekonomi), [finlandssvenskar](https://sv.wikipedia.org/wiki/Finlandssvenskar) och [Svenska Finlands folkting](https://sv.wikipedia.org/wiki/Svenska_Finlands_folkting).
 
 ## Den första utmärkta artikeln
 
@@ -84,7 +86,7 @@ Rapporten *Det svenska Finland på Wikipedia 2026* är en utvidgad uppdatering a
 - **Minus 3 procent:** så mycket har de mänskliga läsarna av artiklarna om det svenska Finland minskat sedan 2020. För hela svenska Wikipedia är minskningen 43 procent.
 - **2 av 14:** så många språkmodeller tänkte på att en svensk författare kan vara från Finland, när de fick frågan vilka de största svenska författarna är.
 
-Det sista resultatet är allt annat än en god nyhet: det svenska Finland är osynligt när frågan inte uttryckligen nämner det. Om det handlar inlägget [Svensk och finne på Wikipedia](/svensk-och-finne/). Rapporten finns här: [länk till rapporten].
+Det sista resultatet är allt annat än en god nyhet: det svenska Finland är osynligt när frågan inte uttryckligen nämner det. Rapporten finns här: [länk till rapporten].
 
 ![Under 50 procent](/img/2026-12-julfest-under-50.jpg)
 <p><small>Under 50 procent av visningarna på svenska Wikipedia kommer i dag från människor.</small></p>
@@ -108,4 +110,4 @@ Det nya 2026 var att SLS inte längre utgår bara från sina egna källor. Där 
 
 ## Tack
 
-Tack till Svenska litteratursällskapet i Finland, Svenska kulturfonden och Föreningen Bokkultur, som har gjort året och boken möjliga. Och tack till alla som kom på julfesten och fyllde i våra frågelappar.
+Tack till Svenska litteratursällskapet i Finland, Svenska kulturfonden och Föreningen Bokkultur, som har gjort året och boken möjliga. Och tack till alla som kom på julfesten och bidrog till diskussionerna.
