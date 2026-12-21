@@ -49,10 +49,10 @@ Pavel Petrovs artikel [Finlands namn](https://sv.wikipedia.org/wiki/Finlands_nam
 
 ## 1,5 miljoner tecken
 
-Sedan den 1 april 2026 har Fredrika skrivit omkring 1,5 miljoner tecken ny text på Wikipedia. Det har gått för att vi blev bättre på att använda AI som hjälpmedel: för att jämföra artiklar mellan olika språk och med källorna, och för att se vad som saknas. AI hjälper oss som människor och wikipedianer, oavsett om vi är ingenjörer eller historiker.
+Sedan den 1 april 2026 har Fredrika skrivit omkring 1,5 miljoner tecken ny text på Wikipedia. Vi har redigerat omkring 500 artiklar på sex språk, och drygt 40 av dem är nya. Historikerna står för omkring 180 av artiklarna, varav 24 nya. Det har gått för att vi blev bättre på att använda AI som hjälpmedel: för att jämföra artiklar mellan olika språk och med källorna, och för att se vad som saknas. AI hjälper oss som människor och wikipedianer, oavsett om vi är ingenjörer eller historiker.
 
 ![Omkring 1,5 MB ny text](/img/2026-12-julfest-1-5-mb.jpg)
-<p><small>Omkring 1,5 miljoner tecken ny text. Bilden: R. W. Ekman, Kejsar Alexander II öppnar lantdagen 1863, via Wikimedia Commons.</small></p>
+<p><small>Omkring 1,5 miljoner tecken ny text. Bilden: R. W. Ekman, Kejsar Alexander II öppnar <a href="https://sv.wikipedia.org/wiki/Lantdagen_1863">lantdagen 1863</a>, via Wikimedia Commons. Artikeln om lantdagen skapade vi på svenska i augusti 2026.</small></p>
 
 ## Volym I
 
