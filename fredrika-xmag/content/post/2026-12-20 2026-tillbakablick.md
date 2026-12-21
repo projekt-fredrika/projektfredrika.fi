@@ -47,9 +47,9 @@ Pavel Petrovs artikel [Finlands namn](https://sv.wikipedia.org/wiki/Finlands_nam
 ![Finlands namn, utmärkt artikel](/img/2026-12-julfest-finlands-namn.jpg)
 <p><small>Finlands namn, den första utmärkta artikeln i Fredrikas regi. Bilden: Generalkarta öfver Storfurstendömet Finland, 1863.</small></p>
 
-## 2,3 miljoner tecken
+## 3,1 miljoner tecken
 
-Sedan den 1 april 2026 har Fredrika skrivit omkring 2,3 miljoner tecken ny text på Wikipedia, varav historikerna omkring 1,5 miljoner. Vi har redigerat omkring 500 artiklar på sex språk, och drygt 40 av dem är nya. Historikerna står för omkring 180 av artiklarna, varav 24 nya. Det har gått för att vi blev bättre på att använda AI som hjälpmedel: för att jämföra artiklar mellan olika språk och med källorna, och för att se vad som saknas. AI hjälper oss som människor och wikipedianer, oavsett om vi är ingenjörer eller historiker.
+Sedan den 1 april 2026 har Fredrika skrivit omkring 3,1 miljoner tecken ny text på Wikipedia, varav historikerna omkring 1,5 miljoner. Vi har redigerat omkring 750 artiklar på sex språk, och drygt 70 av dem är nya. Historikerna står för omkring 180 av artiklarna, varav 24 nya. Det har gått för att vi blev bättre på att använda AI som hjälpmedel: för att jämföra artiklar mellan olika språk och med källorna, och för att se vad som saknas. AI hjälper oss som människor och wikipedianer, oavsett om vi är ingenjörer eller historiker.
 
 ![Omkring 1,5 MB ny text](/img/2026-12-julfest-1-5-mb.jpg)
 <p><small>Historikernas andel: omkring 1,5 miljoner tecken ny text. Bilden: R. W. Ekman, Kejsar Alexander II öppnar <a href="https://sv.wikipedia.org/wiki/Lantdagen_1863">lantdagen 1863</a>, via Wikimedia Commons. Artikeln om lantdagen skapade vi på svenska i augusti 2026.</small></p>
