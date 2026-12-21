@@ -118,4 +118,4 @@ Det nya 2026 var att SLS inte längre utgår bara från sina egna källor. Där 
 
 ## Tack
 
-Tack till Svenska litteratursällskapet i Finland, Svenska kulturfonden och Föreningen Bokkultur, som har gjort året och boken möjliga. Och tack till alla som kom på julfesten och bidrog till diskussionerna.
+Tack till Svenska litteratursällskapet i Finland, Svenska kulturfonden och Föreningen Bokkultur, som har gjort året och boken möjliga. Tack till Maja, Nicole och Sara, som har redigerat artiklarna om personerna i Biografiskt lexikon för Finland. Och tack till alla som kom på julfesten och bidrog till diskussionerna.
