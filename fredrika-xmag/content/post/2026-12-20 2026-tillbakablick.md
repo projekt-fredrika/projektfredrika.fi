@@ -90,16 +90,16 @@ Artikeln bygger på vårt arbete med BLF. Bland de 1 638 personerna har vi ident
 
 ## Rapporten Det svenska Finland på Wikipedia 2026
 
-Rapporten *Det svenska Finland på Wikipedia 2026* är en utvidgad uppdatering av rapporten från 2020. Den växte från 24 till 67 sidor och omfattar 33 242 artiklar. Den visar vad andra och vad Fredrika har åstadkommit, och den är vår slutrapport till Svenska kulturfonden för 2026. Tre resultat:
+Rapporten *Det svenska Finland på Wikipedia 2026* är en utvidgad uppdatering av rapporten från 2020. Den växte från 24 till 68 sidor och omfattar 33 242 artiklar. Den visar vad andra och vad Fredrika har åstadkommit, och den är vår slutrapport till Svenska kulturfonden för 2026. Tre resultat:
 
-![Rapporten 2026: 67 sidor](/img/2026-12-julfest-rapporten.jpg)
-<p><small>Det svenska Finland på Wikipedia 2026: 67 sidor om 33 242 artiklar.</small></p>
+![Rapporten 2026, utkastet från julfesten](/img/2026-12-julfest-rapporten.jpg)
+<p><small>Utkastet som vi visade på julfesten hade 67 sidor. Den färdiga rapporten har 68.</small></p>
 
 - **Under 50 procent** av visningarna på svenska Wikipedia kommer i dag från människor.
 - **Minus 3 procent:** så mycket har de mänskliga läsarna av artiklarna om det svenska Finland minskat sedan 2020. För hela svenska Wikipedia är minskningen 43 procent.
 - **2 av 14:** så många språkmodeller tänkte på att en svensk författare kan vara från Finland, när de fick frågan vilka de största svenska författarna är.
 
-Det sista resultatet är allt annat än en god nyhet: det svenska Finland är osynligt när frågan inte uttryckligen nämner det. Rapporten finns här: [länk till rapporten].
+Det sista resultatet är allt annat än en god nyhet: det svenska Finland är osynligt när frågan inte uttryckligen nämner det. Rapporten finns här: [En lägesrapport: Det svenska Finland på Wikipedia 2026](/det-svenska-finland-pa-wikipedia-2026/).
 
 ![Under 50 procent](/img/2026-12-julfest-under-50.jpg)
 <p><small>Under 50 procent av visningarna på svenska Wikipedia kommer i dag från människor.</small></p>
