@@ -93,8 +93,8 @@ Projekt Fredrika tackar sina bidragsgivare.
 | 2017 | [Tre Smeder](https://tresmeder.fi) (Sparbanksstiftelsen i Helsingfors) | 10 000 € |
 | 2018 | Sparbanksstiftelsen i Nagu | 20 000 € |
 | 2019 | Sparbanksstiftelsen i Nagu | 13 500 € |
-| 2019 | [Svenska kulturfonden](https://www.kulturfonden.fi/), [Konstsamfundet](https://amosanderson.fi/) & [Svenska folkskolans vänner](https://www.sfv.fi/) | 100 000 € |
-| 2020 | Svenska kulturfonden, Konstsamfundet & Svenska folkskolans vänner | 100 000 € |
+| 2019 | [Svenska kulturfonden](https://www.kulturfonden.fi/), [Konstsamfundet](https://amosanderson.fi/) (Amos Andersons fond) & [Svenska folkskolans vänner](https://www.sfv.fi/) | 100 000 € |
+| 2020 | Svenska kulturfonden, Konstsamfundet (Amos Andersons fond) & Svenska folkskolans vänner | 100 000 € |
 | 2021 | Tre Smeder (Sparbanksstiftelsen i Helsingfors) | 50 000 € |
 | 2021 | [Sparbanksstiftelsen i Ingå](https://sparbanksstiftelseninga.fi/) | 20 000 € |
 | 2022 | [Svenska litteratursällskapet i Finland](https://www.sls.fi/) | 50 000 € |
