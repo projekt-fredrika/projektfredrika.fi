@@ -13,9 +13,9 @@ aliases: ['/media/','/fredrika-i-media/']
 
 Vi jobbar både med innehåll och med utveckling av verktyg och system för att underlätta arbetet. Vi välkomnar alla som vill vara med och bidra till projektet.
 
-Projekt Fredrika finansierades 2019-2021 i huvudsak av Svenska kulturfonden, Konstsamfundet och Svenska folkskolans vänner. Vi har också fått bidrag av Stiftelsen Tre Smeder (2017 och 2020) samt Sparbanksstiftelsen i Nagu (2018, 2019). Läs mera om verksamheten i [Årsberättelse 2019](/arsberattelse) och överblicken [Det svenska Finland på Wikipedia 2020](/det-svenska-finland-pa-wikipedia/).
+Verksamheten finansieras med bidrag från stiftelser och fonder, som vi söker för enskilda projekt. Vi utför också [uppdrag på Wikipedia](/fredrika-utfor-uppdrag-pa-wikipedia/) som ligger i linje med föreningens syfte. Tack till alla våra [bidragsgivare](#bidragsgivare)!
 
-Sedan 2021 har Projekt Fredrika gått över till en uppdragscentrerad finansieringsmodell, istället för bidrag. Se [Fredrika utför uppdrag på Wikipedia](/fredrika-utfor-uppdrag-pa-wikipedia/).
+Läs mera om vad vi gör i överblicken [Det svenska Finland på Wikipedia 2020](/det-svenska-finland-pa-wikipedia/).
 
 ## Styrelse {#Styrelse}
 
