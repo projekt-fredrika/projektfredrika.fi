@@ -1,3 +1,8 @@
-{{- /* Föreningens e-postadress, inte i klartext i källkoden. Skriptet i footer.html gör den till en mejllänk. */ -}}
-<span class="epost" data-a="ofni" data-b="if.akirderftkejorp">info (snabel-a) projektfredrika.fi</span>
+{{- /* E-postadress som inte står i klartext i källkoden. Skriptet i footer.html gör den till en mejllänk.
+Utan argument: föreningens info-adress. Annan adress: epost "namn" "domän.fi" */ -}}
+{{- $namn := .Get 0 | default "info" -}}
+{{- $doman := .Get 1 | default "projektfredrika.fi" -}}
+{{- $a := "" -}}{{- range split $namn "" -}}{{- $a = print . $a -}}{{- end -}}
+{{- $b := "" -}}{{- range split $doman "" -}}{{- $b = print . $b -}}{{- end -}}
+<span class="epost" data-a="{{ $a }}" data-b="{{ $b }}">{{ $namn }} (snabel-a) {{ $doman }}</span>
 {{- /* */ -}}
