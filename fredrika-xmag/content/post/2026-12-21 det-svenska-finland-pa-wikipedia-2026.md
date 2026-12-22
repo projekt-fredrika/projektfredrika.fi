@@ -1,17 +1,16 @@
 ---
 title: "En lägesrapport: Det svenska Finland på Wikipedia 2026"
 url: "/det-svenska-finland-pa-wikipedia-2026/"
-date: "2026-12-21"
+date: "2026-12-22"
 images: ["/img/omslag-rapport-2026.jpg"]
 author: ['Robert']
-# Olistat tills vidare; återställ vid publicering:
-# categories: ['Finland']
-# tags: ['wikipedia', 'översikt', 'AI', 'svenska kulturfonden', 'projekt fredrika']
+categories: ['Finland']
+tags: ['wikipedia', 'översikt', 'AI', 'svenska kulturfonden', 'projekt fredrika']
 toc: false
 showImage: false
 draft: false
 _build:
-  list: false
+  list: true
   publishResources: true
   render: true
 ---
