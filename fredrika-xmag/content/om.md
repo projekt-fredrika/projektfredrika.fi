@@ -17,6 +17,14 @@ Projekt Fredrika finansierades 2019-2021 i huvudsak av Svenska kulturfonden, Kon
 
 Sedan 2021 har Projekt Fredrika gått över till en uppdragscentrerad finansieringsmodell, istället för bidrag. Se [Fredrika utför uppdrag på Wikipedia](/fredrika-utfor-uppdrag-pa-wikipedia/).
 
+## Styrelse {#Styrelse}
+
+Projekt Fredrikas styrelse år 2027 är:
+
+* Kaj Arnö (styrelseordförande)
+* Robert Silén (styrelsemedlem)
+* Jessica Parland-von Essen (styrelsemedlem)
+
 ## Projekt Fredrika på nätet
 * [Projekt Fredrikas projektsida på svenska Wikipedia](https://sv.wikipedia.org/wiki/Wikipedia:Projekt_Fredrika), innehållet bland annat listor på våra projekt, samt saknade eller bristfälliga artiklar om det svenska Finland.
     * Fredrika har även projektsida på [finska](https://fi.wikipedia.org/wiki/Wikiprojekti:Projekt_Fredrika), [engelska](https://en.wikipedia.org/wiki/Wikipedia:Projekt_Fredrika), [tyska](https://de.wikipedia.org/wiki/Wikipedia:Projekt_Fredrika), [estniska](https://et.wikipedia.org/wiki/Vikipeedia:Projekt_Fredrika), [franska](https://fr.wikipedia.org/wiki/Wikip%C3%A9dia:Projekt_Fredrika), och  [ryska](https://ru.wikipedia.org/wiki/%D0%92%D0%B8%D0%BA%D0%B8%D0%BF%D0%B5%D0%B4%D0%B8%D1%8F:Projekt_Fredrika).
