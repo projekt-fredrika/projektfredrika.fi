@@ -90,15 +90,15 @@ Projekt Fredrika tackar sina bidragsgivare.
 
 | År | Bidragsgivare |
 | --- | ----------- |
-| 2027 | [Tre Smeder](https://tresmeder.fi) (Sparbanksstiftelsen i Helsingfors), [Kones stiftelse](https://koneensaatio.fi/sv/) |
-| 2026 | [Svenska litteratursällskapet i Finland](https://www.sls.fi/), [Svenska kulturfonden](https://www.kulturfonden.fi/), [Stiftelsen Finlandssvensk Bokkultur](https://www.bokkultur.fi/sv/) |
-| 2025 | Svenska litteratursällskapet i Finland, Svenska kulturfonden, [Harry Schaumans stiftelse](https://www.hss.fi/) |
+| 2027 | [Tre Smeder](https://tresmeder.fi) (Sparbanksstiftelsen i Helsingfors)<br>[Kones stiftelse](https://koneensaatio.fi/sv/) |
+| 2026 | [Svenska litteratursällskapet i Finland](https://www.sls.fi/)<br>[Svenska kulturfonden](https://www.kulturfonden.fi/)<br>[Stiftelsen Finlandssvensk Bokkultur](https://www.bokkultur.fi/sv/) |
+| 2025 | Svenska litteratursällskapet i Finland<br>Svenska kulturfonden<br>[Harry Schaumans stiftelse](https://www.hss.fi/) |
 | 2024 | Svenska litteratursällskapet i Finland |
 | 2023 | Svenska litteratursällskapet i Finland |
-| 2022 | Svenska litteratursällskapet i Finland, [Stiftelsen för Ekenäs Sparbank](https://sesb.fi/) |
-| 2021 | Tre Smeder (Sparbanksstiftelsen i Helsingfors), [Sparbanksstiftelsen i Ingå](https://sparbanksstiftelseninga.fi/) |
-| 2020 | Svenska kulturfonden, [Konstsamfundet](https://amosanderson.fi/) (Amos Andersons fond), [Svenska folkskolans vänner](https://www.sfv.fi/) |
-| 2019 | Sparbanksstiftelsen i Nagu, Svenska kulturfonden, Konstsamfundet (Amos Andersons fond), Svenska folkskolans vänner |
+| 2022 | Svenska litteratursällskapet i Finland<br>[Stiftelsen för Ekenäs Sparbank](https://sesb.fi/) |
+| 2021 | Tre Smeder (Sparbanksstiftelsen i Helsingfors)<br>[Sparbanksstiftelsen i Ingå](https://sparbanksstiftelseninga.fi/) |
+| 2020 | Svenska kulturfonden<br>[Konstsamfundet](https://amosanderson.fi/) (Amos Andersons fond)<br>[Svenska folkskolans vänner](https://www.sfv.fi/) |
+| 2019 | Sparbanksstiftelsen i Nagu<br>Svenska kulturfonden<br>Konstsamfundet (Amos Andersons fond)<br>Svenska folkskolans vänner |
 | 2018 | Sparbanksstiftelsen i Nagu |
 | 2017 | Tre Smeder (Sparbanksstiftelsen i Helsingfors) |
 
