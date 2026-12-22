@@ -209,30 +209,32 @@ tr:nth-child(even) { background: #eee }
   .bidragsgivare th, .bidragsgivare td { padding: 0.6em 0.8em; }
   .bidragsgivare th:last-child, .bidragsgivare td:last-child { padding-right: 1em; }
 }
-.projekt table { border-collapse: collapse; width: 100%; }
+.projekt table { border-collapse: collapse; width: 100%; border-bottom: none; }
 .projekt th, .projekt td {
-  padding: 0.45em 1.2em;
+  padding: 0.7em 1.2em;
   text-align: left;
   vertical-align: top;
   line-height: 1.5;
 }
 .projekt td:nth-last-child(2) { width: 34%; }
 .projekt tr { background: none; }
-.projekt tbody { border-top: 1px solid #ccc; }
-.projekt tbody:nth-of-type(odd) { background: #f3f3f3; }
-.projekt tbody tr:first-child > * { padding-top: 1em; }
-.projekt tbody tr:last-child td { padding-bottom: 1em; }
+.projekt tbody th, .projekt tbody td { background: #f0f0f0; border: 3px solid #fff; }
+.projekt tbody th { background: #e2e2e2; }
+.projekt tbody tr:first-child > * { border-top-width: 14px; }
 .projekt ul { list-style: none; margin: 0; padding: 0; }
 .projekt li { margin: 0 0 0.25em; padding: 0; }
+.projekt li:last-child { margin-bottom: 0; }
 @media (max-width: 600px) {
   .projekt thead { display: none; }
   .projekt table, .projekt tbody, .projekt tr, .projekt th, .projekt td { display: block; }
-  .projekt tbody { padding: 0.8em 0; }
-  .projekt tbody th { font-size: 1.2em; }
-  .projekt th, .projekt td, .projekt tbody tr:first-child > *, .projekt tbody tr:last-child td { padding: 0.2em 0.8em; }
-  .projekt td:nth-last-child(2) { width: auto; margin-top: 0.5em; }
-  .projekt tbody tr td:last-child, .projekt tbody tr:first-child td:last-child { padding-left: 2em; }
-  .projekt td:empty { display: none; }
+  .projekt tbody { margin-top: 1em; }
+  .projekt tbody th, .projekt tbody td, .projekt tbody tr:first-child > * { border: none; }
+  .projekt tbody tr { background: #f0f0f0; border-bottom: 3px solid #fff; padding-bottom: 0.6em; }
+  .projekt tbody th { font-size: 1.2em; padding: 0.3em 0.7em; }
+  .projekt tbody td { background: none; padding: 0.6em 0.8em 0; }
+  .projekt td:nth-last-child(2) { width: auto; }
+  .projekt tbody td:last-child { padding: 0.3em 0.8em 0 2em; }
+  .projekt tbody td:empty { display: none; }
 }
 
 .thumbnail {
