@@ -9,7 +9,7 @@ aliases: ['/media/','/fredrika-i-media/']
 
 ## Välkommen till Projekt Fredrika!
 
-**Projekt Fredrika** är en registrerad förening som jobbar för att förbättra tillgången på täckande och korrekt information om det svenska i Finland på Wikipedia, främst på svenska men också på andra språk.
+**Projekt Fredrika** är en registrerad förening som jobbar för att förbättra tillgången på täckande och korrekt information om det svenska i Finland på Wikipedia, främst på svenska men också på andra språk. Läs föreningens [stadgar](/stadgar/).
 
 Vi jobbar både med innehåll och med utveckling av verktyg och system för att underlätta arbetet. Vi välkomnar alla som vill vara med och bidra till projektet.
 
