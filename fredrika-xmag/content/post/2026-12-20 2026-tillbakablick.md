@@ -92,8 +92,10 @@ Artikeln bygger på vårt arbete med BLF. Bland de 1 638 personerna har vi ident
 
 Rapporten *Det svenska Finland på Wikipedia 2026* är en utvidgad uppdatering av rapporten från 2020. Den växte från 24 till 68 sidor och omfattar 33 242 artiklar. Den visar vad andra och vad Fredrika har åstadkommit, och den är vår slutrapport till Svenska kulturfonden för 2026. Tre resultat:
 
-![Rapporten 2026, utkastet från julfesten](/img/2026-12-julfest-rapporten.jpg)
-<p><small>Utkastet som vi visade på julfesten hade 67 sidor. Den färdiga rapporten har 68.</small></p>
+<figure class="omslag">
+<a href="/det-svenska-finland-pa-wikipedia-2026/"><img src="/img/omslag-rapport-2026.jpg" alt="Frampärmen till En lägesrapport: Det svenska Finland på Wikipedia 2026, med ett kollage av nio personer och humorgruppen KAJ."></a>
+<figcaption>Det svenska Finland på Wikipedia 2026: 68 sidor om 33 242 artiklar. Fotografer och licenser står på rapportens sida 2.</figcaption>
+</figure>
 
 - **Under 50 procent** av visningarna på svenska Wikipedia kommer i dag från människor.
 - **Minus 3 procent:** så mycket har de mänskliga läsarna av artiklarna om det svenska Finland minskat sedan 2020. För hela svenska Wikipedia är minskningen 43 procent.
