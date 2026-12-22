@@ -90,20 +90,20 @@ Projekt Fredrika tackar sina bidragsgivare.
 
 | År | Bidragsgivare | Bidrag |
 | --- | ----------- | -- |
-| 2017 | Tre Smeder (Sparbanksstiftelsen i Helsingfors) | 10 000 € |
+| 2017 | [Tre Smeder](https://tresmeder.fi) (Sparbanksstiftelsen i Helsingfors) | 10 000 € |
 | 2018 | Sparbanksstiftelsen i Nagu | 20 000 € |
 | 2019 | Sparbanksstiftelsen i Nagu | 13 500 € |
-| 2019 | Svenska kulturfonden, Konstsamfundet & Svenska folkskolans vänner | 100 000 € |
+| 2019 | [Svenska kulturfonden](https://www.kulturfonden.fi/), [Konstsamfundet](https://amosanderson.fi/) & [Svenska folkskolans vänner](https://www.sfv.fi/) | 100 000 € |
 | 2020 | Svenska kulturfonden, Konstsamfundet & Svenska folkskolans vänner | 100 000 € |
 | 2021 | Tre Smeder (Sparbanksstiftelsen i Helsingfors) | 50 000 € |
-| 2021 | Sparbanksstiftelsen i Ingå | 20 000 € |
-| 2022 | Svenska litteratursällskapet i Finland | 50 000 € |
-| 2022 | Stiftelsen för Ekenäs Sparbank | 4 000 € |
+| 2021 | [Sparbanksstiftelsen i Ingå](https://sparbanksstiftelseninga.fi/) | 20 000 € |
+| 2022 | [Svenska litteratursällskapet i Finland](https://www.sls.fi/) | 50 000 € |
+| 2022 | [Stiftelsen för Ekenäs Sparbank](https://sesb.fi/) | 4 000 € |
 | 2023 | Svenska litteratursällskapet i Finland | 50 000 € |
 | 2024 | Svenska litteratursällskapet i Finland | 50 000 € |
 | 2025 | Svenska litteratursällskapet i Finland | 50 000 € |
 | 2025 | Svenska kulturfonden | 60 000 € |
-| 2025 | [Harry Schaumans stiftelse](https://hss.rimbert.fi/) | 6 250 € |
+| 2025 | [Harry Schaumans stiftelse](https://www.hss.fi/en/) | 6 250 € |
 | 2026 | Svenska litteratursällskapet i Finland | 50 000 € |
 | 2026 | Svenska kulturfonden | 20 000 € |
 | 2026 | [Stiftelsen Finlandssvensk Bokkultur](https://www.bokkultur.fi/sv/) | 1 000 € |
