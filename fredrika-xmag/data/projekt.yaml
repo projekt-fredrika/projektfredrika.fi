@@ -1,6 +1,7 @@
 # Tabellen "Projekt och bloggar per år" på /om/, senaste året först.
 # projekt: en eller flera rader. "sida" är projektsidan på svenska Wikipedia, utan "Wikipedia:". Utelämna om det inte finns någon.
 # bloggar: inläggens url utan snedstreck. Titeln hämtas från inlägget. Olistade inlägg visas först när de är listade.
+# Ska ett olistat inlägg ändå visas: skriv url och titel, som för Raseborg 2022.
 
 - ar: 2026
   rader:
@@ -149,6 +150,9 @@
     - projekt:
         - namn: "Raseborg"
           sida: "Projekt_Fredrika/Raseborg"
+      bloggar:
+        - url: "raseborg"
+          titel: "Raseborg överblick"
 
 - ar: 2021
   rader:

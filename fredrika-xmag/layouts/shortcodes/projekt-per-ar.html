@@ -11,7 +11,10 @@
 {{- $rader := slice }}
 {{- range .rader }}
   {{- $inlagg := slice }}
-  {{- range .bloggar }}{{ with index $sidor (lower .) }}{{ $inlagg = $inlagg | append . }}{{ end }}{{ end }}
+  {{- range .bloggar }}
+    {{- if reflect.IsMap . }}{{ $inlagg = $inlagg | append (dict "url" (printf "/%s/" .url) "titel" .titel) }}
+    {{- else }}{{ with index $sidor (lower .) }}{{ $inlagg = $inlagg | append (dict "url" .RelPermalink "titel" .Title) }}{{ end }}{{ end }}
+  {{- end }}
   {{- $harSida := false }}
   {{- range .projekt }}{{ if .sida }}{{ $harSida = true }}{{ end }}{{ end }}
   {{- if or $harSida (gt (len $inlagg) 0) (not .bloggar) }}
@@ -27,7 +30,7 @@
 {{- with $p.sida }}<a href="https://sv.wikipedia.org/wiki/Wikipedia:{{ . }}">{{ $p.namn }}</a>{{ else }}{{ $p.namn }}{{ end }}
 {{- end -}}
 </td><td>
-{{- with $rad.inlagg }}<ul>{{ range . }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>{{ end }}</ul>{{ end -}}
+{{- with $rad.inlagg }}<ul>{{ range . }}<li><a href="{{ .url }}">{{ .titel }}</a></li>{{ end }}</ul>{{ end -}}
 </td></tr>
 {{- end }}
 </tbody>
