@@ -96,6 +96,17 @@ Projekt Fredrika tackar sina bidragsgivare.
 | 2019 | Svenska kulturfonden, Konstsamfundet & Svenska folkskolans vänner | 100 000 € |
 | 2020 | Svenska kulturfonden, Konstsamfundet & Svenska folkskolans vänner | 100 000 € |
 | 2021 | Tre Smeder (Sparbanksstiftelsen i Helsingfors) | 50 000 € |
+| 2021 | Sparbanksstiftelsen i Ingå | 20 000 € |
+| 2022 | Svenska litteratursällskapet i Finland | 50 000 € |
+| 2022 | Stiftelsen för Ekenäs Sparbank | 4 000 € |
+| 2023 | Svenska litteratursällskapet i Finland | 50 000 € |
+| 2024 | Svenska litteratursällskapet i Finland | 50 000 € |
+| 2025 | Svenska litteratursällskapet i Finland | 50 000 € |
+| 2025 | Svenska kulturfonden | 60 000 € |
+| 2026 | Svenska litteratursällskapet i Finland | 50 000 € |
+| 2026 | Svenska kulturfonden | 20 000 € |
+| 2026 | [Stiftelsen Finlandssvensk Bokkultur](https://www.bokkultur.fi/sv/) | 1 000 € |
+| 2027 | Tre Smeder (Sparbanksstiftelsen i Helsingfors) | 8 000 € |
 
 Sedan 2021 har Projekt Fredrika gått över till en uppdragscentrerad modell, istället för bidrag. 
 
