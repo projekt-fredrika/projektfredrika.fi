@@ -209,6 +209,31 @@ tr:nth-child(even) { background: #eee }
   .bidragsgivare th, .bidragsgivare td { padding: 0.6em 0.8em; }
   .bidragsgivare th:last-child, .bidragsgivare td:last-child { padding-right: 1em; }
 }
+.projekt table { border-collapse: collapse; width: 100%; }
+.projekt th, .projekt td {
+  padding: 0.45em 1.2em;
+  text-align: left;
+  vertical-align: top;
+  line-height: 1.5;
+}
+.projekt td:nth-last-child(2) { width: 34%; }
+.projekt tr { background: none; }
+.projekt tbody { border-top: 1px solid #ccc; }
+.projekt tbody:nth-of-type(odd) { background: #f3f3f3; }
+.projekt tbody tr:first-child > * { padding-top: 1em; }
+.projekt tbody tr:last-child td { padding-bottom: 1em; }
+.projekt ul { list-style: none; margin: 0; padding: 0; }
+.projekt li { margin: 0 0 0.25em; padding: 0; }
+@media (max-width: 600px) {
+  .projekt thead { display: none; }
+  .projekt table, .projekt tbody, .projekt tr, .projekt th, .projekt td { display: block; }
+  .projekt tbody { padding: 0.8em 0; }
+  .projekt tbody th { font-size: 1.2em; }
+  .projekt th, .projekt td, .projekt tbody tr:first-child > *, .projekt tbody tr:last-child td { padding: 0.2em 0.8em; }
+  .projekt td:nth-last-child(2) { width: auto; margin-top: 0.5em; }
+  .projekt tbody tr td:last-child, .projekt tbody tr:first-child td:last-child { padding-left: 2em; }
+  .projekt td:empty { display: none; }
+}
 
 .thumbnail {
   display: block;

@@ -1,0 +1,36 @@
+{{- /* Bygger tabellen ur data/projekt.yaml. Rader utan projektsida och utan listade bloggar visas inte. */ -}}
+{{- $sidor := dict -}}
+{{- range site.RegularPages -}}
+  {{- $sidor = merge $sidor (dict (strings.Trim .RelPermalink "/" | lower) .) -}}
+{{- end -}}
+<div class="projekt">
+<table>
+<thead><tr><th>År</th><th>Projekt</th><th>Bloggar</th></tr></thead>
+{{- range site.Data.projekt }}
+{{- $ar := .ar }}
+{{- $rader := slice }}
+{{- range .rader }}
+  {{- $inlagg := slice }}
+  {{- range .bloggar }}{{ with index $sidor (lower .) }}{{ $inlagg = $inlagg | append . }}{{ end }}{{ end }}
+  {{- $harSida := false }}
+  {{- range .projekt }}{{ if .sida }}{{ $harSida = true }}{{ end }}{{ end }}
+  {{- if or $harSida (gt (len $inlagg) 0) (not .bloggar) }}
+    {{- $rader = $rader | append (dict "projekt" .projekt "inlagg" $inlagg) }}
+  {{- end }}
+{{- end }}
+<tbody>
+{{- range $i, $rad := $rader }}
+<tr>
+{{- if eq $i 0 }}<th scope="rowgroup" rowspan="{{ len $rader }}">{{ $ar }}</th>{{ end -}}
+<td>
+{{- range $j, $p := $rad.projekt }}{{ if $j }}<br>{{ end }}
+{{- with $p.sida }}<a href="https://sv.wikipedia.org/wiki/Wikipedia:{{ . }}">{{ $p.namn }}</a>{{ else }}{{ $p.namn }}{{ end }}
+{{- end -}}
+</td><td>
+{{- with $rad.inlagg }}<ul>{{ range . }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>{{ end }}</ul>{{ end -}}
+</td></tr>
+{{- end }}
+</tbody>
+{{- end }}
+</table>
+</div>

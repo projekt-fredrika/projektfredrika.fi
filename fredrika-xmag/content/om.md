@@ -106,6 +106,11 @@ Projekt Fredrika tackar sina bidragsgivare.
 
 </div>
 
+## Projekt och bloggar per år
+Projekten länkar till våra projektsidor på Wikipedia, om de har en.
+
+{{< projekt-per-ar >}}
+
 ## Begrepp
 * **Fredrikas lupp** är ett Wikipeda-analysverktyg skapat av Projekt Fredrika. Läs mera vid [/fredrikas-lupp/](/fredrikas-lupp/). 
 
