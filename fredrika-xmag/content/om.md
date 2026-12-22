@@ -90,7 +90,7 @@ Projekt Fredrika tackar sina bidragsgivare.
 
 | År | Bidragsgivare |
 | --- | ----------- |
-| 2027 | [Tre Smeder](https://tresmeder.fi) (Sparbanksstiftelsen i Helsingfors)<br>[Kones stiftelse](https://koneensaatio.fi/sv/) |
+| 2027 | [Kones stiftelse](https://koneensaatio.fi/sv/)<br>[Tre Smeder](https://tresmeder.fi) (Sparbanksstiftelsen i Helsingfors) |
 | 2026 | [Svenska litteratursällskapet i Finland](https://www.sls.fi/)<br>[Svenska kulturfonden](https://www.kulturfonden.fi/)<br>[Stiftelsen Finlandssvensk Bokkultur](https://www.bokkultur.fi/sv/) |
 | 2025 | Svenska litteratursällskapet i Finland<br>Svenska kulturfonden<br>[Harry Schaumans stiftelse](https://www.hss.fi/) |
 | 2024 | Svenska litteratursällskapet i Finland |
