@@ -103,7 +103,7 @@ Projekt Fredrika tackar sina bidragsgivare.
 | 2024 | Svenska litteratursällskapet i Finland | 50 000 € |
 | 2025 | Svenska litteratursällskapet i Finland | 50 000 € |
 | 2025 | Svenska kulturfonden | 60 000 € |
-| 2025 | [Harry Schaumans stiftelse](https://www.hss.fi/en/) | 6 250 € |
+| 2025 | [Harry Schaumans stiftelse](https://www.hss.fi/) | 6 250 € |
 | 2026 | Svenska litteratursällskapet i Finland | 50 000 € |
 | 2026 | Svenska kulturfonden | 20 000 € |
 | 2026 | [Stiftelsen Finlandssvensk Bokkultur](https://www.bokkultur.fi/sv/) | 1 000 € |
