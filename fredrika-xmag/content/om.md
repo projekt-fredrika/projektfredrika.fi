@@ -15,7 +15,7 @@ Vi jobbar både med innehåll och med utveckling av verktyg och system för att 
 
 Verksamheten finansieras med bidrag från stiftelser och fonder, som vi söker för enskilda projekt. Vi utför också [uppdrag på Wikipedia](/fredrika-utfor-uppdrag-pa-wikipedia/) som ligger i linje med föreningens syfte. Tack till alla våra [bidragsgivare](#bidragsgivare)!
 
-Läs mera om vad vi gör i rapporten [Det svenska Finland på Wikipedia 2026](/det-svenska-finland-pa-wikipedia-2026/).
+Läs mera om vad vi gör i rapporten [Det svenska Finland på Wikipedia 2026](/det-svenska-finland-pa-wikipedia-2026/) samt [Projekt och bloggar per år](#projekt-och-bloggar-per-år) nedan.
 
 ## Styrelse {#Styrelse}
 
