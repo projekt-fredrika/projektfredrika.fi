@@ -88,6 +88,8 @@ Projekt Fredrikas [press-bilder](http://wiki.projektfredrika.fi/Press).
 ## Bidragsgivare
 Projekt Fredrika tackar sina bidragsgivare.
 
+<div class="bidragsgivare">
+
 | År | Bidragsgivare |
 | --- | ----------- |
 | 2027 | [Kones stiftelse](https://koneensaatio.fi/sv/)<br>[Tre Smeder](https://tresmeder.fi) (Sparbanksstiftelsen i Helsingfors) |
@@ -101,6 +103,8 @@ Projekt Fredrika tackar sina bidragsgivare.
 | 2019 | Sparbanksstiftelsen i Nagu<br>Svenska kulturfonden<br>Konstsamfundet (Amos Andersons fond)<br>Svenska folkskolans vänner |
 | 2018 | Sparbanksstiftelsen i Nagu |
 | 2017 | Tre Smeder (Sparbanksstiftelsen i Helsingfors) |
+
+</div>
 
 ## Begrepp
 * **Fredrikas lupp** är ett Wikipeda-analysverktyg skapat av Projekt Fredrika. Läs mera vid [/fredrikas-lupp/](/fredrikas-lupp/). 

@@ -197,6 +197,18 @@ table {
 table thead th { border-bottom: 1px solid #ddd; }
 th, td { padding: 5px; }
 tr:nth-child(even) { background: #eee }
+.bidragsgivare table { border-collapse: collapse; }
+.bidragsgivare th, .bidragsgivare td {
+  padding: 0.8em 1.5em;
+  text-align: left;
+  vertical-align: top;
+  line-height: 1.7;
+}
+.bidragsgivare th:last-child, .bidragsgivare td:last-child { padding-right: 5em; }
+@media (max-width: 600px) {
+  .bidragsgivare th, .bidragsgivare td { padding: 0.6em 0.8em; }
+  .bidragsgivare th:last-child, .bidragsgivare td:last-child { padding-right: 1em; }
+}
 
 .thumbnail {
   display: block;
