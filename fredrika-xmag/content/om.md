@@ -39,7 +39,7 @@ Projekt Fredrikas icke-aktiva konton på sociala medier:
 * [Instagram @projektfredrika](https://instagram.com/projektfredrika)
 * [Youtube Projekt Fredrika](https://www.youtube.com/channel/UCTNhBrAT_82vgKTmP0Ur5CQ), flera videon om att redigera på Wikipedia och om Projekt Fredrika överlag
 
-## Projekt Fredrika i median
+## Projekt Fredrika i media
 
 * Kotus artikel, [Dialekt och digitalisering: överföring av material ur Ordbok över Finlands svenska folkmål till Wikidata](https://www.sprakinstitutet.fi/sv/vara_ordbocker/dialektordbocker/ordbok_over_finlands_svenska_folkmal/dialekt_och_digitalisering), av Janina Andersson och Caroline Sandström, mars 2024 
 * Kotus blogg, [Snart kanske Chat GPT talar Pyttisdialekt](https://www.sprakinstitutet.fi/sv/publikationer/sprakspalter/sprakinstitutet_bloggar_2016-/snart_kanske_chat_gpt_talar_pyttisdialekt.40120.blog), av Charlotta af Hällström-Reijonens 24.10.2023
