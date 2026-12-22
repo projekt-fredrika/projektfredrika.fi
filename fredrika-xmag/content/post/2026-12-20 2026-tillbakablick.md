@@ -66,11 +66,17 @@ Boken var inte utlovad i något av projekten. Den kom som en naturlig frukt av a
 ![Frukten: Volym I](/img/2026-12-julfest-frukten.jpg)
 <p><small>Frukten: Volym I. Bilden: Helene Schjerfbeck, De röda äpplena, 1915, Nationalgalleriet, via Wikimedia Commons.</small></p>
 
-## 1 638 personer i Biografiskt lexikon för Finland
+## Med Svenska litteratursällskapet
 
-Biografiskt lexikon för Finland (BLF), som Svenska litteratursällskapet ger ut, beskriver 1 638 personer i Finlands historia. Drygt hälften har en koppling till det svenska i Finland, och dem har vi prioriterat. Tidigare år kunde vi mest lägga in källhänvisningar till BLF i artiklarna om personerna. I år har vi kunnat föra in mycket text, och inte bara på svenska.
+För Svenska litteratursällskapet i Finland (SLS) gjorde vi i år, liksom 2025, fyra arbetspaket: två om det svenska Finland på öppen data i allmänhet och två om Biografiskt lexikon för Finland (BLF), som SLS ger ut.
 
-Överst på listan satte vi tjugo personer, bland dem [Georg August Wallin](https://sv.wikipedia.org/wiki/Georg_August_Wallin), [Edvard Westermarck](https://sv.wikipedia.org/wiki/Edvard_Westermarck), [Ragnar Granit](https://sv.wikipedia.org/wiki/Ragnar_Granit), [Maire Gullichsen](https://sv.wikipedia.org/wiki/Maire_Gullichsen) och [Elisabeth Rehn](https://sv.wikipedia.org/wiki/Elisabeth_Rehn). Sedan fortsatte vi med andra finlandssvenskar och med teman som förryskningen, förfinskningen och [tyskar i Finland](https://sv.wikipedia.org/wiki/Tyskar_i_Finland). När vi lämnade slutrapporten i juni hade vi redigerat eller skapat 220 artiklar på svenska och 183 på engelska.
+Det nya 2026 var att SLS inte längre utgår bara från sina egna källor. Där vi hittade luckor i beskrivningen av det svenska Finland som SLS-källorna inte räcker till, har vi kunnat fylla dem med andra källor.
+
+### 1 638 personer i Biografiskt lexikon för Finland
+
+BLF beskriver 1 638 personer i Finlands historia. Drygt hälften har en koppling till det svenska i Finland, och dem har vi prioriterat. Tidigare år kunde vi mest lägga in källhänvisningar till BLF i artiklarna om personerna. I år har vi kunnat föra in mycket text, och inte bara på svenska.
+
+Överst på listan satte vi tjugo personer, bland dem [Georg August Wallin](https://sv.wikipedia.org/wiki/Georg_August_Wallin), [Edvard Westermarck](https://sv.wikipedia.org/wiki/Edvard_Westermarck), [Ragnar Granit](https://sv.wikipedia.org/wiki/Ragnar_Granit), [Maire Gullichsen](https://sv.wikipedia.org/wiki/Maire_Gullichsen) och [Elisabeth Rehn](https://sv.wikipedia.org/wiki/Elisabeth_Rehn). Sedan fortsatte vi med andra finlandssvenskar och med teman som förryskningen, förfinskningen och [tyskar i Finland](https://sv.wikipedia.org/wiki/Tyskar_i_Finland). När vi lämnade slutrapporten till SLS i juni hade vi redigerat eller skapat 220 artiklar på svenska och 183 på engelska.
 
 Vi har också fört in över 6 000 nya uppgifter i Wikidata, databasen som alla språkversioner av Wikipedia delar: till exempel personernas språk och medborgarskap, och vilka krig de deltog i. Arbetet är dokumenterat på [projektsidan på Wikipedia](https://sv.wikipedia.org/wiki/Wikipedia:Projekt_Fredrika/BLF).
 
@@ -112,12 +118,8 @@ Det sista resultatet är allt annat än en god nyhet: det svenska Finland är os
 ![2 av 14](/img/2026-12-julfest-2-av-14-runeberg-topelius.jpg)
 <p><small>2 av 14 språkmodeller tänkte på en finlandssvensk författare. Bilden: Johan Ludvig Runeberg och Zacharias Topelius, SLS, via Wikimedia Commons.</small></p>
 
-## Med Svenska litteratursällskapet
-
-För Svenska litteratursällskapet i Finland (SLS) gjorde vi i år, liksom 2025, fyra arbetspaket: två om BLF och två om det svenska Finland på öppen data i allmänhet.
-
-Det nya 2026 var att SLS inte längre utgår bara från sina egna källor. Där vi hittade luckor i beskrivningen av det svenska Finland som SLS-källorna inte räcker till, har vi kunnat fylla dem med andra källor.
-
 ## Tack
 
-Tack till Svenska litteratursällskapet i Finland, Svenska kulturfonden och Föreningen Bokkultur, som har gjort året och boken möjliga. Tack till Maja, Nicole och Sara, som har redigerat artiklarna om personerna i Biografiskt lexikon för Finland. Och tack till alla som kom på julfesten och bidrog till diskussionerna.
+Robert och Kaj tackar historikerna Samuel Brander, Valter Finnäs, Ida Karlgren, Johan Pekanmäki och Pavel Petrov, som har skrivit nästan hälften av den nya texten och lärt oss begreppshistoria. Vi tackar också Maja, Nicole och Sara, som har redigerat artiklarna om personerna i BLF.
+
+Tack till Svenska litteratursällskapet i Finland, Svenska kulturfonden och Föreningen Bokkultur, som har gjort året och boken möjliga. Och tack till alla som kom på julfesten och bidrog till diskussionerna.
