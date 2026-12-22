@@ -24,7 +24,7 @@ När vi fick möjligheten att presentera oss på [**Digikult-konferensen**](http
 
 Se den! Njut av bildspråket! Tänk på budskapet! Se den kanske ännu en gång, och berätta för oss (info at projektfredrika punkt fi) vad du tycker.
 
-https://www.youtube.com/watch?v=5D3z\_Msd7F0
+https://www.youtube.com/watch?v=5D3z_Msd7F0
 
 Manus
 -----

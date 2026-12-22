@@ -31,6 +31,6 @@ _"Svenskspråkiga Wikipedia fyller 20 år! Namnet gör klart att det inte är Wi
 
 Vår temadag startar i form av en direktsänd frukostdiskussion med Eric Luth och Josefine Hellroth Larsson från Wikimedia Sverige. Diskussionen sänds klockan 9 finsk tid (8 svensk tid). Vi kommer att visa vår film "[Projekt Fredrika för rikssvenskar](https://projektfredrika.fi/projekt-fredrika-for-rikssvenskar/)" och sedan diskuterar vi. Häng med och lyssna via [den här Youtube-länken](https://www.youtube.com/watch?v=iYc1GuV12MA) eller [den här Facebook-länken](https://www.facebook.com/WikimediaSverige/posts/10158197332172876)!
 
-https://www.youtube.com/watch?v=5D3z\_Msd7F0
+https://www.youtube.com/watch?v=5D3z_Msd7F0
 
 **Projekt Fredrika** förbättrar täckningen av det svenska i Finland på Wikipedia, främst på svenska men också på andra språk. _Läs om oss på Wikipedia (_[Projektsidan](https://sv.wikipedia.org/wiki/Wikipedia:Projekt_Fredrika), [Project page](https://en.wikipedia.org/wiki/Wikipedia:Projekt_Fredrika), [Projektisivut](https://fi.wikipedia.org/wiki/Wikipedia:Projekt_Fredrika), [Projektseite](https://de.wikipedia.org/wiki/Wikipedia:Projekt_Fredrika), [Page du projet](https://fr.wikipedia.org/wiki/Wikipedia:Projekt_Fredrika), [страница проекта](https://ru.wikipedia.org/wiki/Wikipedia:Projekt_Fredrika)) _eller följ oss på [Twitter](https://twitter.com/projektfredrika), [Facebook](https://www.facebook.com/projektfredrika/), eller [Instagram](http://instagram.com/projektfredrika)._
