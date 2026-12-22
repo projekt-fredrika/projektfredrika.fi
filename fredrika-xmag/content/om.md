@@ -27,19 +27,7 @@ Projekt Fredrikas styrelse år 2027 är:
 
 ## Kontakta Projekt Fredrika
 
-<p>E-post: <span id="epost" data-a="ofni" data-b="if.akirderftkejorp">info (snabel-a) projektfredrika.fi</span></p>
-<script>
-/* Adressen sätts ihop i webbläsaren så att den inte står i klartext i källkoden. */
-(function () {
-  var e = document.getElementById('epost');
-  var r = function (s) { return s.split('').reverse().join(''); };
-  var m = r(e.dataset.a) + String.fromCharCode(64) + r(e.dataset.b);
-  var l = document.createElement('a');
-  l.href = 'mail' + 'to:' + m;
-  l.textContent = m;
-  e.replaceChildren(l);
-})();
-</script>
+E-post: {{< epost >}}
 
 ## Projekt Fredrika på nätet
 * [Projekt Fredrikas projektsida på svenska Wikipedia](https://sv.wikipedia.org/wiki/Wikipedia:Projekt_Fredrika), innehållet bland annat listor på våra projekt, samt saknade eller bristfälliga artiklar om det svenska Finland.

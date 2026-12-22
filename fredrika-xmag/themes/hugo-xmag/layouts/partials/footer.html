@@ -27,6 +27,21 @@ hljs.initHighlightingOnLoad();
 </script>
 {{ end }}
 
+{{ if .HasShortcode "epost" }}
+<script>
+(function () {
+  var r = function (s) { return s.split('').reverse().join(''); };
+  document.querySelectorAll('.epost').forEach(function (e) {
+    var m = r(e.dataset.a) + String.fromCharCode(64) + r(e.dataset.b);
+    var l = document.createElement('a');
+    l.href = 'mail' + 'to:' + m;
+    l.textContent = m;
+    e.replaceChildren(l);
+  });
+})();
+</script>
+{{ end }}
+
 {{ template "_internal/google_analytics.html" . }}
 
 </body>

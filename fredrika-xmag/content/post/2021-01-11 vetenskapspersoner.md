@@ -22,7 +22,7 @@ Visste du att fysiker [Gunnar Nordström](https://en.wikipedia.org/wiki/Gunnar_N
 
 Visste du att den mest lästa artikeln på japanska är om [Erik Laxman](https://sv.wikipedia.org/wiki/Erik_Laxman) - vem?! Erik föddes 1737 i Nyslott, gjorde karriär österut som naturforskare och försökte till och med etablera kontakter mellan Ryssland och Japan.
 
-Vi är nyfikna vad du tycker om listan: **vem saknas? vem borde ha bättre sida?** Tipsa oss på: info@projektfredrika.fi
+Vi är nyfikna vad du tycker om listan: **vem saknas? vem borde ha bättre sida?** Tipsa oss på: {{< epost >}}
 
 Listan
 ------

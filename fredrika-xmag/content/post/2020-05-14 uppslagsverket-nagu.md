@@ -46,7 +46,7 @@ Priser, inklusive porto:
 * Fyra böcker: 145€
 * Fem böcker: 175€
 
-Om du vill beställa boken utomlands kan du kontakta oss via info@projektfredrika.fi så berättar vi mera om priserna.
+Om du vill beställa boken utomlands kan du kontakta oss via {{< epost >}} så berättar vi mera om priserna.
 
 ## Den konkreta boken: Utseende, omfattning, språk
 

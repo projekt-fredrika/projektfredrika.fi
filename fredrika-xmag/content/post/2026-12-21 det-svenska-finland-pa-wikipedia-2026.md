@@ -57,4 +57,4 @@ ISBN 978-952-19711-3-6 (PDF)
 
 ## Hör av dej
 
-Saknar du något i rapporten, eller är du intresserad av ett visst tema på Wikipedia: en ort, en bransch eller en tid? Hör av dej till [info@projektfredrika.fi](mailto:info@projektfredrika.fi)!
+Saknar du något i rapporten, eller är du intresserad av ett visst tema på Wikipedia: en ort, en bransch eller en tid? Hör av dej till {{< epost >}}!

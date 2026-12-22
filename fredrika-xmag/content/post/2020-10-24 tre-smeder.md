@@ -89,7 +89,7 @@ För Wikipedia är **källor** a och o. Man fabulerar inte fritt på Wikipedia, 
 
 En god källa: "_Här är Helsingfors_", Ingegerd Lundén Cronström 1964
 
-Hör av er till info@projektfredrika.fi!
+Hör av er till {{< epost >}}!
 
 ## Vi behöver hjälp av akademiker
 
@@ -97,7 +97,7 @@ Vi söker **sakkunniga** som kan hjälpa oss i kvistiga frågor om Helsingfors' 
 
 Fast vi vet redan nu att namnfrågor kan vara tidskrävande att ändra i. Intresserade må läsa [hur vi lyckades ändra](https://de.wikipedia.org/wiki/Diskussion:Finnl%C3%A4ndischer_Bahnhof) det historievidriga [Finnischer Bahnhof](https://de.wikipedia.org/wiki/Finnischer_Bahnhof) till det korrekta [Finnländischer Bahnhof](https://de.wikipedia.org/wiki/Finnl%C3%A4ndischer_Bahnhof). Okej, den ligger i St. Petersburg och inte i H:fors, men vi kommer säkert att stöta på liknande möjligheter att på ett slående sätt tydliggöra existensen av det svenska Finland. Trovärdigheten blir hög, då insikter framgår i väldigt specifika sammanhang – såsom [i passagen där det dagligdags inte längre brukliga ordet "finnländisch" förklaras](https://de.wikipedia.org/wiki/Finnl%C3%A4ndischer_Bahnhof#Name).
 
-Hör av er till info@projektfredrika.fi!
+Hör av er till {{< epost >}}!
 
 ![](/2020/10/2015-08-26_IMG_5145-766x1024.jpg)
 
@@ -107,7 +107,7 @@ Tre Smeder
 
 Vi söker **ambassadörer** för det svenska Finland på ett flertal språk, och en mycket hög andel av dem torde bo i Helsingfors. Med "ambassadörer" avser vi i Wikipedia bevandrade personer med annat modersmål än svenska, men med stark anknytning till det svenska Finland.
 
-Hör av er till info@projektfredrika.fi!
+Hör av er till {{< epost >}}!
 
 ## Vi behöver hjälp av landshövdingar
 
@@ -115,7 +115,7 @@ Det tog år att nå dit vi nu nått med Helsingfors och Tre Smeder. År av insik
 
 Eftersom Fredrikas personliga sakkunskap och kontaktnät inte överallt är lika täckande som i Nagu och Helsingfors, vill vi skapa ett nät av "inrikes ambassadörer", som vi Runeberg till ära valt att kalla [landshövdingar](https://sv.wikipedia.org/wiki/Olof_Wibelius). Med er landshövdingars hjälp vill vi kunna göra djupdykningar på andra orter, stora som små. Vi kan börja bums, för arbetet tar mycket kalendertid – då det gäller att bygga upp kontakter till lokala mecenater, sakkunniga, fotografer och eldsjälar.
 
-Hör av er till info@projektfredrika.fi!
+Hör av er till {{< epost >}}!
 
 ## Det här blir skoj!
 

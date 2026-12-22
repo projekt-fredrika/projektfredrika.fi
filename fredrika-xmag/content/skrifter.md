@@ -80,7 +80,7 @@ Några möjliga exempel på kommande volymer:
 
 Vilka band det blir avgörs av intresse, behov och finansiering. Volym I kunde också ges ut på andra språk.
 
-Har du ett ämne inom det svenska Finland som du tycker förtjänar en bok byggd på öppna data? Hör av dej till [info@projektfredrika.fi](mailto:info@projektfredrika.fi).
+Har du ett ämne inom det svenska Finland som du tycker förtjänar en bok byggd på öppna data? Hör av dej till {{< epost >}}.
 
 ## En föregångare utanför serien: Uppslagsverket Nagu
 

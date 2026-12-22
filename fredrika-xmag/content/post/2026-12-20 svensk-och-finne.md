@@ -104,7 +104,7 @@ Det vill säga: många finnar är kulturellt, språkligt och delvis etniskt sven
 
 På Wikipedia kan sådana ändringar leda till redigeringskrig. Då räcker det inte att jag tycker något; jag måste kunna citera en trovärdig källa. Därför hoppas vi på råg i ryggen i form av texter som går att citera, till exempel från Folktinget och från [Charlotta af Hällström-Reijonen](https://sv.wikipedia.org/wiki/Charlotta_af_Hällström-Reijonen), som leder den svenska avdelningen vid Institutet för de inhemska språken.
 
-Vad tycker du? Skriv till oss: info@projektfredrika.fi.
+Vad tycker du? Skriv till oss: {{< epost >}}.
 
 ![För det svenska i Finland!](/img/2026-12-julfest-skal.jpg)
 <p><small>För det svenska i Finland!</small></p>

@@ -27,4 +27,4 @@ Rapporten sammanställd av oss - Projekt Fredrika - ämnar väcka nyfikenhet i W
 
 Är du intresserad att se en rapport för ett specifikt temaområde? En viss ort, personer i en specifik bransch, eller nån annan vinkling du är intresserad av på Wikipedia? Vi bidrar gärna till att göra Wikipedia mera greppbart.
 
-Hör av dej till [info@projektfredrika.fi](mailto:info@projektfredrika.fi)!
+Hör av dej till {{< epost >}}!

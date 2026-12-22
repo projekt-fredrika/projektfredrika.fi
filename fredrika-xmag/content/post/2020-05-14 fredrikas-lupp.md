@@ -34,10 +34,10 @@ Programmet är byggt med programmeringsspråket Python (som finns inbyggt i varj
 
 ## Vilket ämne skulle du vilja se Luppens resultat för? Begär en analys!
 
-Mejla oss: info@projektfredrika.fi
+Mejla oss: {{< epost >}}
 
 ## Använda luppen själv?
 
 Om du vill köra luppen själv, kan du be om koden av Projekt Fredrika. Verktyget kräver tillsvidare goda IT-kunskaper att använda. Programmet laddas ner på datorn och körs lokalt med terminalkommandon.
 
-Mejla oss: info@projektfredrika.fi
+Mejla oss: {{< epost >}}
