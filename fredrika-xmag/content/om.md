@@ -35,9 +35,9 @@ E-post: {{< epost >}}
 
 Projekt Fredrikas icke-aktiva konton på sociala medier:
 
-* [Twitter @projektfredrika](https://twitter.com/projektfredrika)
-* [Instagram @projektfredrika](https://instagram.com/projektfredrika)
 * [Youtube Projekt Fredrika](https://www.youtube.com/channel/UCTNhBrAT_82vgKTmP0Ur5CQ), flera videon om att redigera på Wikipedia och om Projekt Fredrika överlag
+* [Instagram @projektfredrika](https://instagram.com/projektfredrika)
+* [X @projektfredrika](https://twitter.com/projektfredrika)
 
 ## Projekt Fredrika i media
 
