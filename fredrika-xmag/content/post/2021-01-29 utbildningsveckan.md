@@ -32,7 +32,7 @@ Till vår stora glädje var de positivt inställda och lovade försöka hjälpa 
 
 https://twitter.com/projektfredrika/status/1354029167613009920
 
-https://twitter.com/Hanken\_fi/status/1354059624597639170
+https://twitter.com/Hanken_fi/status/1354059624597639170
 
 Hanken antog utmaningen via Twitter.
 
@@ -48,7 +48,7 @@ En av de största överraskningarna den här veckan var att Karen Spens, som har
 
 Arbetet blir extra roligt då vi får respons!
 
-https://twitter.com/karen\_spens/status/1354752101742764033
+https://twitter.com/karen_spens/status/1354752101742764033
 
 En annan meriterad person vi skrev om den här veckan var [Jessica Rosenholm, professor i farmaci och läkemedelsutveckling vid Åbo Akademi](https://sv.wikipedia.org/wiki/Jessica_Rosenholm).
 
