@@ -108,6 +108,7 @@ Projekt Fredrika tackar sina bidragsgivare.
 | 2026 | Svenska kulturfonden | 20 000 € |
 | 2026 | [Stiftelsen Finlandssvensk Bokkultur](https://www.bokkultur.fi/sv/) | 1 000 € |
 | 2027 | Tre Smeder (Sparbanksstiftelsen i Helsingfors) | 8 000 € |
+| 2027 | [Kones stiftelse](https://koneensaatio.fi/sv/) | 50 000 € |
 
 Sedan 2021 har Projekt Fredrika gått över till en uppdragscentrerad modell, istället för bidrag. 
 
