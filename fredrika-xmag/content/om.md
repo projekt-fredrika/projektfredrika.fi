@@ -88,27 +88,19 @@ Projekt Fredrikas [press-bilder](http://wiki.projektfredrika.fi/Press).
 ## Bidragsgivare
 Projekt Fredrika tackar sina bidragsgivare.
 
-| År | Bidragsgivare | Bidrag |
-| --- | ----------- | -- |
-| 2017 | [Tre Smeder](https://tresmeder.fi) (Sparbanksstiftelsen i Helsingfors) | 10 000 € |
-| 2018 | Sparbanksstiftelsen i Nagu | 20 000 € |
-| 2019 | Sparbanksstiftelsen i Nagu | 13 500 € |
-| 2019 | [Svenska kulturfonden](https://www.kulturfonden.fi/), [Konstsamfundet](https://amosanderson.fi/) (Amos Andersons fond) & [Svenska folkskolans vänner](https://www.sfv.fi/) | 100 000 € |
-| 2020 | Svenska kulturfonden, Konstsamfundet (Amos Andersons fond) & Svenska folkskolans vänner | 100 000 € |
-| 2021 | Tre Smeder (Sparbanksstiftelsen i Helsingfors) | 50 000 € |
-| 2021 | [Sparbanksstiftelsen i Ingå](https://sparbanksstiftelseninga.fi/) | 20 000 € |
-| 2022 | [Svenska litteratursällskapet i Finland](https://www.sls.fi/) | 50 000 € |
-| 2022 | [Stiftelsen för Ekenäs Sparbank](https://sesb.fi/) | 4 000 € |
-| 2023 | Svenska litteratursällskapet i Finland | 50 000 € |
-| 2024 | Svenska litteratursällskapet i Finland | 50 000 € |
-| 2025 | Svenska litteratursällskapet i Finland | 50 000 € |
-| 2025 | Svenska kulturfonden | 60 000 € |
-| 2025 | [Harry Schaumans stiftelse](https://www.hss.fi/) | 6 250 € |
-| 2026 | Svenska litteratursällskapet i Finland | 50 000 € |
-| 2026 | Svenska kulturfonden | 20 000 € |
-| 2026 | [Stiftelsen Finlandssvensk Bokkultur](https://www.bokkultur.fi/sv/) | 1 000 € |
-| 2027 | Tre Smeder (Sparbanksstiftelsen i Helsingfors) | 8 000 € |
-| 2027 | [Kones stiftelse](https://koneensaatio.fi/sv/) | 50 000 € |
+| År | Bidragsgivare |
+| --- | ----------- |
+| 2027 | [Tre Smeder](https://tresmeder.fi) (Sparbanksstiftelsen i Helsingfors), [Kones stiftelse](https://koneensaatio.fi/sv/) |
+| 2026 | [Svenska litteratursällskapet i Finland](https://www.sls.fi/), [Svenska kulturfonden](https://www.kulturfonden.fi/), [Stiftelsen Finlandssvensk Bokkultur](https://www.bokkultur.fi/sv/) |
+| 2025 | Svenska litteratursällskapet i Finland, Svenska kulturfonden, [Harry Schaumans stiftelse](https://www.hss.fi/) |
+| 2024 | Svenska litteratursällskapet i Finland |
+| 2023 | Svenska litteratursällskapet i Finland |
+| 2022 | Svenska litteratursällskapet i Finland, [Stiftelsen för Ekenäs Sparbank](https://sesb.fi/) |
+| 2021 | Tre Smeder (Sparbanksstiftelsen i Helsingfors), [Sparbanksstiftelsen i Ingå](https://sparbanksstiftelseninga.fi/) |
+| 2020 | Svenska kulturfonden, [Konstsamfundet](https://amosanderson.fi/) (Amos Andersons fond), [Svenska folkskolans vänner](https://www.sfv.fi/) |
+| 2019 | Sparbanksstiftelsen i Nagu, Svenska kulturfonden, Konstsamfundet (Amos Andersons fond), Svenska folkskolans vänner |
+| 2018 | Sparbanksstiftelsen i Nagu |
+| 2017 | Tre Smeder (Sparbanksstiftelsen i Helsingfors) |
 
 ## Begrepp
 * **Fredrikas lupp** är ett Wikipeda-analysverktyg skapat av Projekt Fredrika. Läs mera vid [/fredrikas-lupp/](/fredrikas-lupp/). 
