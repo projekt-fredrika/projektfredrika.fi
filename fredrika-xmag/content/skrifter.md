@@ -58,7 +58,7 @@ Kaj Arnö, Samuel Brander, Valter Finnäs, Ida Karlgren, Johan Pekanmäki, Pavel
 
 * Svenska litteratursällskapet i Finland
 * Svenska kulturfonden
-* Stiftelsen Bokkultur
+* Stiftelsen Finlandssvensk Bokkultur
 
 ### Ladda ner
 

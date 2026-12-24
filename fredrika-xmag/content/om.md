@@ -46,19 +46,21 @@ Projekt Fredrika tackar sina bidragsgivare.
 
 | År | Bidragsgivare |
 | --- | ----------- |
-| 2027 | [Kones stiftelse](https://koneensaatio.fi/sv/)<br>[Tre Smeder](https://tresmeder.fi) (Sparbanksstiftelsen i Helsingfors) |
+| 2027 | [Konestiftelsen](https://koneensaatio.fi/sv/)<br>[Stiftelsen Tre Smeder](https://tresmeder.fi) |
 | 2026 | [Svenska litteratursällskapet i Finland](https://www.sls.fi/)<br>[Svenska kulturfonden](https://www.kulturfonden.fi/)<br>[Stiftelsen Finlandssvensk Bokkultur](https://www.bokkultur.fi/sv/) |
 | 2025 | Svenska litteratursällskapet i Finland<br>Svenska kulturfonden<br>[Harry Schaumans stiftelse](https://www.hss.fi/) |
 | 2024 | Svenska litteratursällskapet i Finland |
 | 2023 | Svenska litteratursällskapet i Finland |
 | 2022 | Svenska litteratursällskapet i Finland<br>[Stiftelsen för Ekenäs Sparbank](https://sesb.fi/) |
-| 2021 | Tre Smeder (Sparbanksstiftelsen i Helsingfors)<br>[Sparbanksstiftelsen i Ingå](https://sparbanksstiftelseninga.fi/) |
-| 2020 | Svenska kulturfonden<br>[Konstsamfundet](https://amosanderson.fi/) (Amos Andersons fond)<br>[Svenska folkskolans vänner](https://www.sfv.fi/) |
-| 2019 | Sparbanksstiftelsen i Nagu<br>Svenska kulturfonden<br>Konstsamfundet (Amos Andersons fond)<br>Svenska folkskolans vänner |
+| 2021 | Stiftelsen Tre Smeder<br>[Sparbanksstiftelsen i Ingå](https://sparbanksstiftelseninga.fi/)<br>[Konstsamfundet](https://amosanderson.fi/) (numera Amos Andersons fond) |
+| 2020 | Svenska kulturfonden<br>Konstsamfundet<br>[Svenska folkskolans vänner](https://www.sfv.fi/) |
+| 2019 | Sparbanksstiftelsen i Nagu<br>Svenska kulturfonden<br>Konstsamfundet<br>Svenska folkskolans vänner |
 | 2018 | Sparbanksstiftelsen i Nagu |
-| 2017 | Tre Smeder (Sparbanksstiftelsen i Helsingfors) |
+| 2017 | Stiftelsen Tre Smeder |
 
 </div>
+
+Föreningen har också utfört [uppdrag](/fredrika-utfor-uppdrag-pa-wikipedia/) för bland andra Raseborgs stad, Tekniska Föreningen i Finland och Alandica Shipping Academy.
 
 ## Projekt och bloggar per år
 Projekten länkar till våra projektsidor på Wikipedia, om de har en.

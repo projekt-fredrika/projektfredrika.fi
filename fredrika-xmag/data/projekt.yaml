@@ -26,6 +26,8 @@
         - namn: "Förryskning"
           sida: "Projekt_Fredrika/Förryskning"
       bloggar:
+        - url: "skrifter"
+          titel: "Boken Volym I: Centrala begrepp"
         - "finlands_namn"
     - projekt:
         - namn: "Biografiskt lexikon för Finland"
